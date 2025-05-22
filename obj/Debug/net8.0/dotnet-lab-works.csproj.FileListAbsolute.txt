@@ -1,0 +1,14 @@
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.GeneratedMSBuildEditorConfig.editorconfig
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.AssemblyInfoInputs.cache
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.AssemblyInfo.cs
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.csproj.CoreCompileInputs.cache
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/bin/Debug/net8.0/dotnet-lab-works
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/bin/Debug/net8.0/dotnet-lab-works.deps.json
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/bin/Debug/net8.0/dotnet-lab-works.runtimeconfig.json
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/bin/Debug/net8.0/dotnet-lab-works.dll
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/bin/Debug/net8.0/dotnet-lab-works.pdb
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.dll
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/refint/dotnet-lab-works.dll
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.pdb
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/dotnet-lab-works.genruntimeconfig.cache
+/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/Debug/net8.0/ref/dotnet-lab-works.dll
