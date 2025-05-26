@@ -43,3 +43,10 @@ mkdir HelloWorld
 cd HelloWorld
 dotnet new console
 ![alt text](image.png)
+
+
+### add sql driver 
+dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
+
+
+dotnet add package <package_name>

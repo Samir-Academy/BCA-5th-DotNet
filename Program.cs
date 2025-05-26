@@ -1,9 +1,10 @@
 ﻿using System;
+using PostgreSqlDatabaseTest;
 
 class Program
 {
     static void Main(string[] args)
     {
-        LinqAggregate.invoke2();
+        PsqlDatabase.Invoke();
     }
 }
