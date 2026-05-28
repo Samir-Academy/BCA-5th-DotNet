@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/dotnet-lab-works.csproj": {}
+    "/home/samir/college/BCA/5th-sem/dotnet/projects/dotnet-console-app/dotnet-lab-works.csproj": {}
   },
   "projects": {
-    "/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/dotnet-lab-works.csproj": {
+    "/home/samir/college/BCA/5th-sem/dotnet/projects/dotnet-console-app/dotnet-lab-works.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/dotnet-lab-works.csproj",
+        "projectUniqueName": "/home/samir/college/BCA/5th-sem/dotnet/projects/dotnet-console-app/dotnet-lab-works.csproj",
         "projectName": "dotnet-lab-works",
-        "projectPath": "/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/dotnet-lab-works.csproj",
+        "projectPath": "/home/samir/college/BCA/5th-sem/dotnet/projects/dotnet-console-app/dotnet-lab-works.csproj",
         "packagesPath": "/home/samir/.nuget/packages/",
-        "outputPath": "/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/obj/",
+        "outputPath": "/home/samir/college/BCA/5th-sem/dotnet/projects/dotnet-console-app/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/samir/.nuget/NuGet/NuGet.Config"
@@ -64,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.409/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.421/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bqGS+SSRXc8=",
+  "dgSpecHash": "AGIDy48AoAM=",
   "success": true,
-  "projectFilePath": "/home/samir/college-notes/DotNet-Technology/dotnet-lab-works/dotnet-lab-works.csproj",
+  "projectFilePath": "/home/samir/college/BCA/5th-sem/dotnet/projects/dotnet-console-app/dotnet-lab-works.csproj",
   "expectedPackageFiles": [
     "/home/samir/.nuget/packages/microsoft.entityframeworkcore/9.0.1/microsoft.entityframeworkcore.9.0.1.nupkg.sha512",
     "/home/samir/.nuget/packages/microsoft.entityframeworkcore.abstractions/9.0.1/microsoft.entityframeworkcore.abstractions.9.0.1.nupkg.sha512",
